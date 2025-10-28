@@ -1,0 +1,5 @@
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Application\obj\Debug\net9.0\MyApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Application\obj\Debug\net9.0\MyApp.Application.AssemblyInfoInputs.cache
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Application\obj\Debug\net9.0\MyApp.Application.AssemblyInfo.cs
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Application\obj\Debug\net9.0\MyApp.Application.csproj.CoreCompileInputs.cache
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Application\obj\Debug\net9.0\MyApp.Application.csproj.AssemblyReference.cache

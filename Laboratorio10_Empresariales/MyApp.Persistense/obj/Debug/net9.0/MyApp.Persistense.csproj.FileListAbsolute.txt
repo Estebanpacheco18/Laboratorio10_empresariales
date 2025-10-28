@@ -1,0 +1,11 @@
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\bin\Debug\net9.0\MyApp.Persistense.deps.json
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\bin\Debug\net9.0\MyApp.Persistense.dll
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\bin\Debug\net9.0\MyApp.Persistense.pdb
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\MyApp.Persistense.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\MyApp.Persistense.AssemblyInfoInputs.cache
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\MyApp.Persistense.AssemblyInfo.cs
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\MyApp.Persistense.csproj.CoreCompileInputs.cache
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\MyApp.Persistense.dll
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\refint\MyApp.Persistense.dll
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\MyApp.Persistense.pdb
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Persistense\obj\Debug\net9.0\ref\MyApp.Persistense.dll

@@ -1,0 +1,6 @@
+@Laboratorio10_Empresariales_HostAddress = http://localhost:5115
+
+GET {{Laboratorio10_Empresariales_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

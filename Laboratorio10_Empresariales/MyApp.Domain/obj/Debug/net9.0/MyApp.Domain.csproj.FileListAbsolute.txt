@@ -1,0 +1,12 @@
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\MyApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\MyApp.Domain.AssemblyInfoInputs.cache
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\MyApp.Domain.AssemblyInfo.cs
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\MyApp.Domain.csproj.CoreCompileInputs.cache
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\bin\Debug\net9.0\MyApp.Domain.deps.json
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\bin\Debug\net9.0\MyApp.Domain.dll
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\bin\Debug\net9.0\MyApp.Domain.pdb
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\MyApp.Domain.csproj.AssemblyReference.cache
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\MyApp.Domain.dll
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\refint\MyApp.Domain.dll
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\MyApp.Domain.pdb
+D:\CSharp\Laboratorio10_empresariales\Laboratorio10_Empresariales\MyApp.Domain\obj\Debug\net9.0\ref\MyApp.Domain.dll
